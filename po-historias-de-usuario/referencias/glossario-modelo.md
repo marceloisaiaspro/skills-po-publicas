@@ -31,5 +31,5 @@
 |--|--|--|--|
 | <projeto> | <ex.: New → In Progress → Code Review → QA → Closed> | <ex.: título, descrição, data estimada, estimativa> | <ex.: não pula estados; Code Review exige evidências> |
 
-**Estimativa padrão quando o time não estimar:** <ex.: 4h ou 8h>
+**Padrão quando o PO não informar:** estimativa <ex.: 8h, um dia de trabalho> · data estimada <ex.: 15 dias corridos à frente> · severidade <ex.: média>
 **Quem revisa (sem QA dedicado?):** <ex.: outro dev, tech lead e teste prático do PO>

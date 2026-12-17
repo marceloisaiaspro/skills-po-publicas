@@ -14,12 +14,12 @@
 ## Resumo
 | Situação | Itens |
 |--|--|
-| ✅ Concluído, validado, testado e publicado | |
-| 🔧 Em atuação, com cards criados | |
-| 📋 Cards abertos | |
-| 🗓 Alinhamento futuro (roadmap) | |
-| ❓ Precisa de reunião com o cliente / em análise | |
-| ⛔ Recusado / fora de escopo | |
+| Concluído (validado, testado e publicado) | |
+| Em atuação (cards criados) | |
+| Cards abertos | |
+| Alinhamento futuro (roadmap) | |
+| Em análise (precisa de reunião com o cliente) | |
+| Recusado ou fora de escopo | |
 
 ## Temas (agrupados pelo problema)
 | Tema | Itens | Encaminhamento | Leitura |

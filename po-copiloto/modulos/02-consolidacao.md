@@ -16,14 +16,13 @@ O cliente pede soluções ("botão", "relatório", "igual à rotina X"). Agrupe 
 ## 3. Classificar cada item
 Para cada item: **tipo** e **encaminhamento** (módulo 01), **situação** e **origem**.
 
-| Situação | Símbolo |
-|---|---|
-| Concluído, validado, testado e publicado | ✅ |
-| Em atuação, com cards criados | 🔧 |
-| Cards abertos, aguardando | 📋 |
-| Alinhamento futuro (roadmap) | 🗓 |
-| Precisa de reunião com o cliente / em análise | ❓ |
-| Recusado ou fora de escopo (com motivo) | ⛔ |
+Situação, sempre em texto (sem ícones nem símbolos):
+- Concluído (validado, testado e publicado)
+- Em atuação (cards criados)
+- Cards abertos
+- Alinhamento futuro (roadmap)
+- Em análise (precisa de reunião com o cliente)
+- Recusado ou fora de escopo (com motivo)
 
 ## 4. Triagem para decidir o que detalhar agora
 | # | Demanda | Tipo | Encaminhamento | Valor percebido | Recomendação |

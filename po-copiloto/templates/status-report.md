@@ -4,10 +4,10 @@
 ```markdown
 # Status Report — <Cliente>
 
-**Situação atual:** 🟢 / 🟡 / 🔴 <uma frase> — atualizado em DD/MM/AAAA
-<!-- ou, ao encerrar: **Situação final:** ✅ Entregue / ❌ Cancelado (<quando e por quê, em uma frase>) -->
+**Situação atual:** No prazo / Em risco / Fora do trilho — <uma frase> — atualizado em DD/MM/AAAA
+<!-- ou, ao encerrar: **Situação final:** Entregue / Cancelado (<quando e por quê, em uma frase>) -->
 
-> 🏁 **Marco de entrega:** DD/MM/AAAA — <o que foi entregue e como foi aceito>.
+> **Marco de entrega:** DD/MM/AAAA — <o que foi entregue e como foi aceito>.
 
 | Data | Relatório | Fase |
 |--|--|--|
@@ -20,7 +20,7 @@
 ```markdown
 # DD-MM-AAAA - Status Report - <tema>
 
-**Semáforo:** 🟢 / 🟡 / 🔴 — <motivo em uma frase; se mudou de cor, o porquê>
+**Situação:** No prazo / Em risco / Fora do trilho — <motivo em uma frase; se mudou, o porquê>
 **Resumo:** <uma frase com o mais importante>
 
 | | |
@@ -70,7 +70,7 @@
 
 ## C. Versão para a liderança (até 200 palavras)
 ```
-Status: 🟢/🟡/🔴 — <cliente/projeto>
+Status: No prazo / Em risco / Fora do trilho — <cliente/projeto>
 Resumo: <uma frase>
 Avanços: <resultado alcançado, ligado ao objetivo>
 Riscos que precisam de ajuda: <risco> — <plano> — <pedido>

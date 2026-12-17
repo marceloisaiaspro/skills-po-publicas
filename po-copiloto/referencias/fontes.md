@@ -1,5 +1,7 @@
 # Fontes e créditos
 
+Skills criadas por **Marcelo Isaías** no trabalho real de Product Owner, a partir das skills e do método recebidos do **Prof. Marcelo Neves** e das referências abaixo, e generalizadas para qualquer time. Podem ser usadas e compartilhadas; a adaptação à realidade de quem recebe (contexto, produtos, clientes, board) é feita pelo próprio usuário.
+
 O conteúdo desta skill foi **adaptado com palavras próprias** e combinado com a prática real de um Product Owner em produtos B2B. Nenhum trecho foi copiado.
 
 | Fonte | O que inspirou | Onde aparece |

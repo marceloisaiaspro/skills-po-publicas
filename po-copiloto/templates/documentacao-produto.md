@@ -9,7 +9,7 @@ Acessos: <ambientes, logins e senhas conforme decisão do time — ver módulo 1
 
 | Seção | Página | Status |
 |--|--|--|
-| 1 | Visão do Produto | ✅ / 🚧 |
+| 1 | Visão do Produto | Pronto / Em construção |
 | 2 | Especificação Funcional | |
 | 3 | Regras de Negócio | |
 | 4 | Casos de Uso | |

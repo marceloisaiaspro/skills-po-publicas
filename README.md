@@ -6,8 +6,8 @@ Elas nasceram do uso real no dia a dia de um PO de produtos B2B integrados a ERP
 
 | Skill | Para quê | Versão |
 |--|--|--|
-| [`po-historias-de-usuario`](po-historias-de-usuario/SKILL.md) | Escrever, fatiar e revisar Histórias de Usuário, Tasks autossuficientes, Bugs, Spikes e Débitos Técnicos, com 3 Cs, INVEST, critérios em sentenças simples e validação em Gherkin | 1.0.0 |
-| [`po-copiloto`](po-copiloto/SKILL.md) | Co-PO e co-PM: triagem de demandas, consolidação de pedidos de clientes, priorização com premissas, decisão e "não" com argumento, descoberta, status report, roadmap e documentação de produto | 1.0.0 |
+| [`po-historias-de-usuario`](po-historias-de-usuario/SKILL.md) | Escrever, fatiar e revisar Histórias de Usuário, Tasks autossuficientes, Bugs, Spikes e Débitos Técnicos, com 3 Cs, INVEST, critérios em sentenças simples e validação em Gherkin | 1.1.0 |
+| [`po-copiloto`](po-copiloto/SKILL.md) | Co-PO e co-PM: triagem de demandas, consolidação de pedidos de clientes, priorização com premissas, decisão e "não" com argumento, descoberta, status report, roadmap e documentação de produto | 1.1.0 |
 
 ## O que tem de diferente
 - **Nunca supõe regra de negócio:** o que falta vira pergunta em aberto, com dono.

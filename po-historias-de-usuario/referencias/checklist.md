@@ -33,12 +33,20 @@
 - [ ] Bug com severidade (campo e texto), passos, regra quebrada, ordem entre camadas e homologação do PO.
 - [ ] Linha `Cobre: RFxx / RNxx` quando o produto tiver especificação; critérios citam a regra pelo código; nenhum código criado.
 - [ ] Teste em produção com o bloco **PLANO DE REVERSÃO**.
-- [ ] Campos exigidos pelo board conferidos (glossário do time); responsável informado pelo PO.
+- [ ] Campos exigidos pelo board conferidos (glossário do time); sem informação do PO, padrão do time; responsável informado pelo PO, ou sem responsável se o item não foi ativado.
+- [ ] Item com História pai; pontos herdados de outro item descritos por inteiro.
 - [ ] Riscos com ação definida; perguntas registradas.
 
 ## Definition of Done (alinhada ao fluxo do board)
+**Pronto da Task ou do Bug de desenvolvimento**
 - [ ] **Code Review** aprovado (outro dev ou tech lead).
 - [ ] **QA** executado com o roteiro do card (dev, tech lead ou PO), incluindo os cenários Gherkin.
-- [ ] Teste prático de uso realizado pelo PO no cenário do cliente (perfis e isolamento de permissão).
-- [ ] Aprovação para o deploy e publicação em produção.
-- [ ] Wiki atualizada quando aplicável → estado de concluído do projeto.
+- [ ] Teste prático de uso realizado pelo PO em homologação, no cenário do cliente (perfis e isolamento de permissão).
+- [ ] Estado de concluído do processo do board.
+
+**Pronto da História**
+- [ ] Todos os filhos fechados.
+- [ ] Critérios atendidos.
+- [ ] Se houver entrega publicada, publicação em produção conferida pelo PO, somente leitura.
+- [ ] Documentação atualizada quando aplicável.
+- [ ] Comentário de encerramento (seção 6, "História como registro de aceite").

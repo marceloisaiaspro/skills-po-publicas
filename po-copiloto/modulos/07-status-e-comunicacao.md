@@ -2,14 +2,14 @@
 
 ## 1. Status report
 **Estrutura na Wiki** (ver `templates/status-report.md`):
-- **Página-índice por cliente:** situação atual (com semáforo), marco de entrega, tabela `Data | Relatório | Fase` e link para as Solicitações Consolidadas.
+- **Página-índice por cliente:** situação atual (com o semáforo em texto), marco de entrega, tabela `Data | Relatório | Fase` e link para as Solicitações Consolidadas.
 - **Relatório datado** (uma subpágina por data): cabeçalho, entregue e validado, pendentes, decisões e desdobramentos, linha do tempo (quando houver), **Leitura do PO**, próximos passos.
 
-**Semáforo — use com honestidade:**
-- 🟢 **No prazo:** sem risco relevante. Não é a cor padrão; é a cor de quando está mesmo bem.
-- 🟡 **Em risco:** atraso ou risco materializado, com mitigação em curso. Mude para amarelo **no primeiro sinal**: quanto antes, mais opções.
-- 🔴 **Fora do trilho:** sem mitigação ao alcance do time; precisa de decisão de fora (escopo, prazo, pessoas). Use quando precisar de ajuda, não quando já for tarde.
-- Ao mudar de cor, escreva o motivo.
+**Semáforo — use com honestidade, sempre em texto (cores só no material pessoal do PO, quando ele pedir):**
+- **No prazo:** sem risco relevante. Não é a cor padrão; é a cor de quando está mesmo bem.
+- **Em risco:** atraso ou risco materializado, com mitigação em curso. Mude para Em risco **no primeiro sinal**: quanto antes, mais opções.
+- **Fora do trilho:** sem mitigação ao alcance do time; precisa de decisão de fora (escopo, prazo, pessoas). Use quando precisar de ajuda, não quando já for tarde.
+- Ao mudar de situação, escreva o motivo.
 
 **Riscos (ROAM):** cada risco aparece como **Resolvido**, **Com dono** (quem e o que faz), **Aceito** (por que seguimos sem mitigar) ou **Mitigado** (o que foi feito). Risco sem plano não entra no relatório sem a frase "precisamos de…".
 
@@ -31,7 +31,7 @@
 | **Atrito** | Chamados abertos e reabertos, tempo de resposta | Chamados subindo ou o mesmo problema voltando |
 | **Expectativa** | Pedidos de algo que o produto não se propõe a fazer | Vários pedidos fora de escopo no mesmo tema |
 | **Relacionamento** | Quem fala com a empresa, tom, escalonamentos | Sócio ou dono entrando na conversa; silêncio longo |
-Dois sinais em alerta = semáforo 🟡 e conversa proativa com o cliente. Com poucos clientes, cada cancelamento pesa; o objetivo é ver o risco antes do distrato.
+Dois sinais em alerta = situação Em risco e conversa proativa com o cliente. Com poucos clientes, cada cancelamento pesa; o objetivo é ver o risco antes do distrato.
 
 ## 2. Versões por público (o mesmo fato, perguntas diferentes)
 | Público | O que quer saber | Formato |
